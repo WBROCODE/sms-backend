@@ -40,3 +40,8 @@
 2026-11-23T00:09:26.894-08:00  INFO 87546 --- [sms-backend] [RMI TCP Connection(2)-192.168.12.248] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2026-11-23T00:09:26.895-08:00  INFO 87546 --- [sms-backend] [RMI TCP Connection(2)-192.168.12.248] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
 2026-11-23T00:09:29.366-08:00 DEBUG 87546 --- [sms-backend] [http-nio-8080-exec-1] org.hibernate.SQL                        : select s1_0.id,s1_0.email_id,s1_0.first_name,s1_0.last_name from students s1_0 where s1_0.id=?
+2026-11-23T00:11:22.031-08:00  INFO 87546 --- [sms-backend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-23T00:11:24.038-08:00  INFO 87546 --- [sms-backend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-23T00:11:24.046-08:00  INFO 87546 --- [sms-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-23T00:11:24.049-08:00  INFO 87546 --- [sms-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-23T00:11:24.050-08:00  INFO 87546 --- [sms-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
